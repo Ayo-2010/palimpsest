@@ -4,6 +4,14 @@ A manuscript-style writing archive with layered revisions, marginalia, version c
 
 **Live demo:** https://ayo-2010.github.io/palimpsest/
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Keep multiple folios in a parchment archive
